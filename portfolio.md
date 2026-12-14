@@ -1,17 +1,18 @@
 ---
 name: Tic Tac Toe AI
-tagline: Un bot che impara tutte le partite possibili
-description: Programma in C++ che costruisce l'intero albero del tris, lo salva su file e poi gioca consultandolo. Un addestramento che non è machine learning, ma enumerazione completa, possibile solo perché il gioco è piccolo.
-highlight: Albero completo · C++ e puntatori
+tagline: Un bot che conosce tutte le partite possibili
+description: Programma C++ che enumera l'intero albero del tris, lo salva su file e gioca consultandolo. Nessun machine learning, enumerazione completa con puntatori e identificativi stabili per il salvataggio.
+highlight: Albero completo · C++ · salvataggio su file
 stack:
-  - C++
-languages: [C++]
+  linguaggi: [C++]
 types: [game, tool]
-priority: 5
+priority: 4
 status: finished
 start_date: 2021-09
 end_date: 2021-12
 ---
+
+Un tris che non sbaglia mai, perché conosce l'albero completo delle partite e lo consulta invece di imparare.
 
 ## Contesto
 
@@ -53,6 +54,6 @@ Il salvataggio è una riga per nodo: scacchiera, identificativo del padre, ident
 
 ## Stato e limiti
 
-Progetto concluso e non più mantenuto: compila, funziona e ha fatto il suo lavoro.
+Progetto concluso: compila, funziona e ha fatto il suo lavoro.
 
 I limiti, per come li vedo oggi: l'enumerazione senza deduplicazione ricrea lo stesso stato raggiunto in ordini diversi, e nel codice c'è un commento che spiega perché la versione con deduplicazione era troppo lenta; il menu dell'allenamento offre una modalità multithreading che è rimasta lì ma non è implementata; e non ci sono test, perché la verifica era giocare.
